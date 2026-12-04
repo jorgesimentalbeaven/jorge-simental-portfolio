@@ -76,6 +76,8 @@ Power BI • SQL • Python • Tableau • Business Analytics
 ## Proyectos
 
 ### RappiPlus | Rentabilidad, Conversión y Retención
+
+🔗 https://github.com/jorgesimentalbeaven/rappiplus-profitability-retention
 Análisis integral de rentabilidad, comportamiento de usuarios, funnel de conversión y retención utilizando Python, SQL y Power BI.
 
 ### Andes Capital Real Estate | Business Intelligence Inmobiliario
