@@ -1,4 +1,4 @@
-orge Arturo Simental Beaven Murúa
+Jorge Arturo Simental Beaven Murúa
 Business Analyst | Data Analytics | Business Intelligence | Supply Chain Analytics
 📍 Escuinapa, Sinaloa, México
 
