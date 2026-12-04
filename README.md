@@ -91,6 +91,7 @@ Power BI • SQL • Python • Tableau • Business Analytics
 Análisis integral de rentabilidad, comportamiento de usuarios, funnel de conversión y retención utilizando Python, SQL y Power BI.
 
 
+🔗 [Ver Proyecto Completo](https://github.com/jorgesimentalbeaven/rappiplus-profitability-retention)
 🔗[Ver Proyecto Completo] https://github.com/jorgesimentalbeaven/rappiplus-profitability-retention
 
 ---
