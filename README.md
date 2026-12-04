@@ -22,12 +22,14 @@ Mi experiencia combina conocimiento práctico de negocio con capacidades analít
 
 ## Habilidades
 
-### Business Intelligence
+## Tecnologías
+
 - Power BI
+- SQL
+- Python
 - Tableau
-- Dashboard Development
-- Data Visualization
-- KPI Development
+- Excel
+- GitHub
 
 ### Data Analytics
 - SQL
