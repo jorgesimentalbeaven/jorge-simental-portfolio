@@ -31,8 +31,8 @@
 📊 Data Analytics Projects
 
 - [RappiPlus | Rentabilidad, Conversión y Retención](https://github.com/jorgesimentalbeaven/rappiplus-profitability-retention)
-- [Andes Capital Real Estate | Business Intelligence Inmobiliario](https://github.com/jorgesimentalbeaven/NOMBRE-REPO-ANDES-CAPITAL)
-- [Andes Retail Group | Dashboard Ejecutivo Comercial](https://github.com/jorgesimentalbeaven/NOMBRE-REPO-ANDES-RETAIL)
+- [Andes Capital Real Estate | Business Intelligence Inmobiliario](https://github.com/jorgesimentalbeaven/andes-capital-real-estate)
+- [Andes Retail Group | Dashboard Ejecutivo Comercial](https://github.com/jorgesimentalbeaven/andes-retail-group-dashboard)
   
 ---
 
