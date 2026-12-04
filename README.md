@@ -31,13 +31,14 @@ Mi experiencia combina conocimiento práctico de negocio con capacidades analít
 - Excel
 - GitHub
 
-### Data Analytics
-- SQL
-- Python
-- Pandas
-- Data Cleaning
+### Capacidades Analíticas
+- Business Analytics 
 - Exploratory Data Analysis
-- Business Analytics
+- Data Cleaning
+- Data Visualization
+- KPI Development
+- Dashboard Development
+- Data Storytelling
 
 ### Negocio y Operaciones
 - Supply Chain Management
@@ -47,7 +48,13 @@ Mi experiencia combina conocimiento práctico de negocio con capacidades analít
 - Process Improvement
 
 ---
+## Certificaciones
 
+✅ TripleTen - Data Analytics
+
+Power BI • SQL • Python • Tableau • Business Analytics
+
+---
 ## Proyectos
 
 ### RappiPlus | Rentabilidad, Conversión y Retención
