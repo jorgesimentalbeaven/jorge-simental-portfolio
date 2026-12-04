@@ -8,6 +8,7 @@
 
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 
+
 # Jorge Arturo Simental Beaven Murúa
 
 ## Business Analyst | Data Analytics | Business Intelligence | Supply Chain Analytics
