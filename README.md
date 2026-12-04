@@ -1,3 +1,13 @@
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+
 # Jorge Arturo Simental Beaven Murúa
 
 ## Business Analyst | Data Analytics | Business Intelligence | Supply Chain Analytics
@@ -89,7 +99,7 @@ Análisis integral de rentabilidad, comportamiento de usuarios, funnel de conver
 
 Desarrollo de solución analítica con Power BI, modelo estrella, DAX y KPIs para análisis comercial y financiero.
 
-🔗 https://github.com/jorgesimentalbeaven/andes-capital-real-estate
+🔗[Ver Proyecto Completo] https://github.com/jorgesimentalbeaven/andes-capital-real-estate
 
 ---
 
@@ -97,7 +107,7 @@ Desarrollo de solución analítica con Power BI, modelo estrella, DAX y KPIs par
 
 Dashboard interactivo para análisis de ventas, rentabilidad, segmentos de clientes y desempeño por país.
 
-🔗 https://github.com/jorgesimentalbeaven/andes-retail-group-dashboard
+🔗[Ver Proyecto Completo] https://github.com/jorgesimentalbeaven/andes-retail-group-dashboard
 
 ---
 
