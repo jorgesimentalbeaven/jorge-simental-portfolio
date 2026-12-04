@@ -25,8 +25,7 @@
 
 ## CV
 
-[Descargar mi CV en PDF](https://1drv.ms/b/c/74de973cc27100d5/IQB0jK7tbkh1S7lE-AQHsAX1AQ7Ht-OkrvwkNIl-usRIjvc?e=2ovfQu)
-
+[Descargar mi CV en PDF](https://github.com/jorgesimentalbeaven/jorge-simental-portfolio/blob/77a88287eba30c2bb2429290ffbde958cd1c67b9/CV%20Jorge%20Simental%20CA.pdf)
 ---
 
 📊 Data Analytics Projects
