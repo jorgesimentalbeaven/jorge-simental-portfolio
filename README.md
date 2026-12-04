@@ -15,6 +15,7 @@ Transformo datos en información útil para la toma de decisiones. Combino anál
 ## CV
 
 [Descargar mi CV en PDF](https://github.com/jorgesimentalbeaven/jorge-simental-portfolio/blob/77a88287eba30c2bb2429290ffbde958cd1c67b9/CV%20Jorge%20Simental%20CA.pdf)
+
 ---
 
 
@@ -25,7 +26,10 @@ Transformo datos en información útil para la toma de decisiones. Combino anál
 ---
 
 ## Portfolio
-  
+
+🔗 Portfolio Principal:
+https://github.com/jorgesimentalbeaven/jorge-simental-portfolio
+
 ---
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
