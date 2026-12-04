@@ -25,7 +25,7 @@
 
 ## CV
 
-[Descargar mi CV en PDF](Jorge_Simental_CV.pdf)
+[Descargar mi CV en PDF](https://1drv.ms/b/c/74de973cc27100d5/IQB0jK7tbkh1S7lE-AQHsAX1AQ7Ht-OkrvwkNIl-usRIjvc?e=2ovfQu)
 
 ---
 
