@@ -20,6 +20,16 @@
 
 ---
 
+## Portfolio
+
+📊 Data Analytics Projects
+
+- RappiPlus | Rentabilidad, Conversión y Retención
+- Andes Capital Real Estate
+- Andes Retail Group
+
+---
+
 ## Sobre mí
 
 Profesional con más de 25 años de experiencia en operaciones, cadena de suministro, abastecimiento, certificaciones y exportación.
