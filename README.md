@@ -76,7 +76,6 @@ Power BI • SQL • Python • Tableau • Business Analytics
 ## Proyectos
 
 ### RappiPlus | Rentabilidad, Conversión y Retención
-
 Análisis integral de rentabilidad, comportamiento de usuarios, funnel de conversión y retención utilizando Python, SQL y Power BI.
 
 🔗 https://github.com/jorgesimentalbeaven/rappiplus-profitability-retention
@@ -84,9 +83,12 @@ Análisis integral de rentabilidad, comportamiento de usuarios, funnel de conver
 ### Andes Capital Real Estate | Business Intelligence Inmobiliario
 Desarrollo de solución analítica con Power BI, modelo estrella, DAX y KPIs para análisis comercial y financiero.
 
+🔗 https://github.com/jorgesimentalbeaven/andes-capital-real-estate
+
 ### Andes Retail Group | Dashboard Ejecutivo Comercial
 Dashboard interactivo para análisis de ventas, rentabilidad, segmentos de clientes y desempeño por país.
 
+🔗 https://github.com/jorgesimentalbeaven/andes-retail-group-dashboard
 ---
 
 ## Objetivo Profesional
