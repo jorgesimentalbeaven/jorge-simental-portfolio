@@ -23,12 +23,16 @@
 
 ## Portfolio
 
+## CV
+
+[Descargar mi CV en PDF](Jorge_Simental_CV.pdf)
+
 📊 Data Analytics Projects
 
-- RappiPlus | Rentabilidad, Conversión y Retención
-- Andes Capital Real Estate
-- Andes Retail Group
-
+- [RappiPlus | Rentabilidad, Conversión y Retención](https://github.com/jorgesimentalbeaven/NOMBRE-REPO-RAPPIPLUS)
+- [Andes Capital Real Estate | Business Intelligence Inmobiliario](https://github.com/jorgesimentalbeaven/NOMBRE-REPO-ANDES-CAPITAL)
+- [Andes Retail Group | Dashboard Ejecutivo Comercial](https://github.com/jorgesimentalbeaven/NOMBRE-REPO-ANDES-RETAIL)
+  
 ---
 
 ## Sobre mí
