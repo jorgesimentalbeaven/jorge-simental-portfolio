@@ -92,7 +92,6 @@ Análisis integral de rentabilidad, comportamiento de usuarios, funnel de conver
 
 
 🔗 [Ver Proyecto Completo](https://github.com/jorgesimentalbeaven/rappiplus-profitability-retention)
-🔗[Ver Proyecto Completo] https://github.com/jorgesimentalbeaven/rappiplus-profitability-retention
 
 ---
 
@@ -100,7 +99,7 @@ Análisis integral de rentabilidad, comportamiento de usuarios, funnel de conver
 
 Desarrollo de solución analítica con Power BI, modelo estrella, DAX y KPIs para análisis comercial y financiero.
 
-🔗[Ver Proyecto Completo] https://github.com/jorgesimentalbeaven/andes-capital-real-estate
+🔗 [Ver Proyecto Completo](https://github.com/jorgesimentalbeaven/andes-capital-real-estate)
 
 ---
 
@@ -108,7 +107,7 @@ Desarrollo de solución analítica con Power BI, modelo estrella, DAX y KPIs par
 
 Dashboard interactivo para análisis de ventas, rentabilidad, segmentos de clientes y desempeño por país.
 
-🔗[Ver Proyecto Completo] https://github.com/jorgesimentalbeaven/andes-retail-group-dashboard
+🔗 [Ver Proyecto Completo](https://github.com/jorgesimentalbeaven/andes-retail-group-dashboard)
 
 ---
 
