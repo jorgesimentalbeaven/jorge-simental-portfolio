@@ -1,3 +1,33 @@
+# Jorge Arturo Simental Beaven Murúa
+
+## Business Analyst | Data Analytics | Business Intelligence | Supply Chain Analytics | Power BI | SQL |  Python
+
+Transformo datos en información útil para la toma de decisiones. Combino análisis de datos con experiencia en operaciones, Supply Chain y agroindustria.
+
+📊 Data Analytics Projects
+
+- [RappiPlus | Rentabilidad, Conversión y Retención](https://github.com/jorgesimentalbeaven/rappiplus-profitability-retention)
+- [Andes Capital Real Estate | Business Intelligence Inmobiliario](https://github.com/jorgesimentalbeaven/andes-capital-real-estate)
+- [Andes Retail Group | Dashboard Ejecutivo Comercial](https://github.com/jorgesimentalbeaven/andes-retail-group-dashboard)
+
+---
+
+## CV
+
+[Descargar mi CV en PDF](https://github.com/jorgesimentalbeaven/jorge-simental-portfolio/blob/77a88287eba30c2bb2429290ffbde958cd1c67b9/CV%20Jorge%20Simental%20CA.pdf)
+---
+
+
+📧 jorgesimentalbeaven@gmail.com
+
+🔗 LinkedIn: https://linkedin.com/in/jorgeasimental
+
+---
+
+## Portfolio
+  
+---
+
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -8,32 +38,6 @@
 
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 
-
-# Jorge Arturo Simental Beaven Murúa
-
-## Business Analyst | Data Analytics | Business Intelligence | Supply Chain Analytics
-
-📍 Sinaloa, México
-
-📧 jorgesimentalbeaven@gmail.com
-
-🔗 LinkedIn: https://linkedin.com/in/jorgeasimental
-
----
-
-## Portfolio
-
-## CV
-
-[Descargar mi CV en PDF](https://github.com/jorgesimentalbeaven/jorge-simental-portfolio/blob/77a88287eba30c2bb2429290ffbde958cd1c67b9/CV%20Jorge%20Simental%20CA.pdf)
----
-
-📊 Data Analytics Projects
-
-- [RappiPlus | Rentabilidad, Conversión y Retención](https://github.com/jorgesimentalbeaven/rappiplus-profitability-retention)
-- [Andes Capital Real Estate | Business Intelligence Inmobiliario](https://github.com/jorgesimentalbeaven/andes-capital-real-estate)
-- [Andes Retail Group | Dashboard Ejecutivo Comercial](https://github.com/jorgesimentalbeaven/andes-retail-group-dashboard)
-  
 ---
 
 ## Sobre mí
