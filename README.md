@@ -19,6 +19,21 @@ Actualmente complemento esta experiencia con Data Analytics, Business Intelligen
 Mi experiencia combina conocimiento práctico de negocio con capacidades analíticas orientadas a optimización de procesos, seguimiento de KPIs, análisis de desempeño y mejora continua.
 
 ---
+## Experiencia Destacada
+
+✅ Más de 25 años de experiencia profesional
+
+✅ Gestión de operaciones agroindustriales
+
+✅ 13,000 toneladas por temporada en cadenas de suministro
+
+✅ Liderazgo de equipos de hasta 500 colaboradores
+
+✅ Exportaciones a Estados Unidos, Canadá, Europa e Israel
+
+✅ Business Intelligence y Data Analytics
+
+---
 
 ## Habilidades
 
@@ -32,13 +47,16 @@ Mi experiencia combina conocimiento práctico de negocio con capacidades analít
 - GitHub
 
 ### Capacidades Analíticas
-- Business Analytics 
-- Exploratory Data Analysis
 - Data Cleaning
-- Data Visualization
+- Exploratory Data Analysis (EDA)
 - KPI Development
 - Dashboard Development
+- Data Visualization
 - Data Storytelling
+- Business Analytics
+- DAX
+- Cohort Analysis
+- Funnel Analysis
 
 ### Negocio y Operaciones
 - Supply Chain Management
@@ -50,7 +68,7 @@ Mi experiencia combina conocimiento práctico de negocio con capacidades analít
 ---
 ## Certificaciones
 
-✅ TripleTen - Data Analytics
+🎓TripleTen - Professional Data Analytics Program
 
 Power BI • SQL • Python • Tableau • Business Analytics
 
@@ -70,4 +88,4 @@ Dashboard interactivo para análisis de ventas, rentabilidad, segmentos de clien
 
 ## Objetivo Profesional
 
-Combinar experiencia en operaciones agroindustriales y gestión empresarial con análisis de datos para transformar información compleja en decisiones estratégicas orientadas a resultados.
+Combinar experiencia en operaciones agroindustriales, cadena de suministro y gestión empresarial con análisis de datos para transformar información compleja en decisiones estratégicas orientadas a resultados.
