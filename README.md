@@ -1,2 +1,47 @@
-# jorge-simental-portfolio
+orge Arturo Simental Beaven Murúa
 Business Analyst | Data Analytics | Business Intelligence | Supply Chain Analytics
+📍 Escuinapa, Sinaloa, México
+
+📧 jorgesimentalbeaven@gmail.com
+
+🔗 LinkedIn: https://linkedin.com/in/jorgeasimental
+
+Sobre mí
+Profesional con más de 25 años de experiencia en operaciones, cadena de suministro, abastecimiento, certificaciones y exportación.
+
+Actualmente complemento esta experiencia con Data Analytics, Business Intelligence, Power BI, SQL, Python y Tableau para transformar datos complejos en información útil para la toma de decisiones empresariales.
+
+Mi experiencia combina conocimiento práctico de negocio con capacidades analíticas orientadas a optimización de procesos, seguimiento de KPIs, análisis de desempeño y mejora continua.
+
+Habilidades
+Business Intelligence
+Power BI
+Tableau
+Dashboard Development
+Data Visualization
+KPI Development
+Data Analytics
+SQL
+Python
+Pandas
+Data Cleaning
+Exploratory Data Analysis
+Business Analytics
+Negocio y Operaciones
+Supply Chain Management
+Procurement
+Vendor Development
+Operations Management
+Process Improvement
+Proyectos
+RappiPlus | Rentabilidad, Conversión y Retención
+Análisis integral de rentabilidad, comportamiento de usuarios, funnel de conversión y retención utilizando Python, SQL y Power BI.
+
+Andes Capital Real Estate | Business Intelligence Inmobiliario
+Desarrollo de solución analítica con Power BI, modelo estrella, DAX y KPIs para análisis comercial y financiero.
+
+Andes Retail Group | Dashboard Ejecutivo Comercial
+Dashboard interactivo para análisis de ventas, rentabilidad, segmentos de clientes y desempeño por país.
+
+Objetivo Profesional
+Combinar experiencia en operaciones agroindustriales y gestión empresarial con análisis de datos para transformar información compleja en decisiones estratégicas orientadas a resultados.
