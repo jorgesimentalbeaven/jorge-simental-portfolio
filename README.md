@@ -23,9 +23,13 @@
 
 ## Portfolio
 
+---
+
 ## CV
 
 [Descargar mi CV en PDF](Jorge_Simental_CV.pdf)
+
+---
 
 📊 Data Analytics Projects
 
