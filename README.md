@@ -2,7 +2,7 @@
 
 ## Business Analyst | Data Analytics | Business Intelligence | Supply Chain Analytics
 
-📍 Escuinapa, Sinaloa, México
+📍 Sinaloa, México
 
 📧 jorgesimentalbeaven@gmail.com
 
