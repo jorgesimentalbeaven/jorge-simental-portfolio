@@ -31,6 +31,16 @@ Transformo datos en información útil para la toma de decisiones. Combino anál
 
 ## Portafolio
 
+## Portafolio
+
+📊 [Ver Portafolio Profesional](https://github.com/jorgesimentalbeaven/jorge-simental-portfolio/blob/main/Portafolio%20Jorge%20Simental.pdf)
+
+📄 [CV Versión Completa](https://github.com/jorgesimentalbeaven/jorge-simental-portfolio/blob/main/Jorge_Simental_CV_Completo.pdf)
+
+📄 [CV Versión Corta](https://github.com/jorgesimentalbeaven/jorge-simental-portfolio/blob/main/Jorge_Simental_CV_Corto.pdf)
+
+🎓 [Certificado TripleTen Data Analyst](https://github.com/jorgesimentalbeaven/jorge-simental-portfolio/blob/main/Certificado_TripleTen_Data_Analyst.pdf)
+
 🔗 Portfolio Principal:
 
 (https://github.com/jorgesimentalbeaven/jorge-simental-portfolio/blob/d53d252a8e90366cdc0b98fc43ed2ca590afab1c/Portafolio%20Jorge%20Simental.pdf)
