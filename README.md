@@ -25,7 +25,7 @@ Transformo datos en información útil para la toma de decisiones. Combino anál
 
 📧 jorgesimentalbeaven@gmail.com
 
-🔗 Ver perfil de LinkedIn
+[🔗 Ver perfil de LinkedIn](www.linkedin.com/in/jorgeasimental)
 
 ---
 
