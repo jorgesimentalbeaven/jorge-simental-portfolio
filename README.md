@@ -33,7 +33,7 @@ Transformo datos en información útil para la toma de decisiones. Combino anál
 
 📊 [Ver Portafolio Profesional](https://github.com/jorgesimentalbeaven/jorge-simental-portfolio/blob/main/Portafolio%20Jorge%20Simental.pdf)
 
-🎓 [Certificado TripleTen Data Analyst](https://github.com/jorgesimentalbeaven/jorge-simental-portfolio/blob/main/Certificado_TripleTen_Data_Analyst.pdf)
+🎓 [Certificado TripleTen Data Analyst](https://github.com/jorgesimentalbeaven/jorge-simental-portfolio/blob/a3217b437c97e471a7a8dbc42561886967d29d75/Certificado%20TripleTen%20Data%20Analyst.pdf)
 
 ---
 
