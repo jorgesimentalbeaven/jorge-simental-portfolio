@@ -18,9 +18,7 @@ Transformo datos en información útil para la toma de decisiones. Combino anál
 
 ## CV
 
-📄 Descargar CV Profesional
-
-[Descargar mi CV en PDF](https://github.com/jorgesimentalbeaven/jorge-simental-portfolio/blob/77a88287eba30c2bb2429290ffbde958cd1c67b9/CV%20Jorge%20Simental%20CA.pdf)
+[📄 Descargar CV Profesional](https://github.com/jorgesimentalbeaven/jorge-simental-portfolio/blob/77a88287eba30c2bb2429290ffbde958cd1c67b9/CV%20Jorge%20Simental%20CA.pdf)
 
 ---
 
