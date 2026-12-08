@@ -27,6 +27,10 @@ Transformo datos en información útil para la toma de decisiones. Combino anál
 
 [🔗 Ver perfil de LinkedIn](www.linkedin.com/in/jorgeasimental)
 
+www.linkedin.com/in/jorgeasimental
+
+https://linkedin.com/in/jorgeasimental
+
 ---
 
 ## Portafolio
