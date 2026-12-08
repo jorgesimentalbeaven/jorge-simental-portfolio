@@ -18,6 +18,8 @@ Transformo datos en información útil para la toma de decisiones. Combino anál
 
 ## CV
 
+📄 Descargar CV Profesional
+
 [Descargar mi CV en PDF](https://github.com/jorgesimentalbeaven/jorge-simental-portfolio/blob/77a88287eba30c2bb2429290ffbde958cd1c67b9/CV%20Jorge%20Simental%20CA.pdf)
 
 ---
@@ -25,17 +27,13 @@ Transformo datos en información útil para la toma de decisiones. Combino anál
 
 📧 jorgesimentalbeaven@gmail.com
 
-🔗 LinkedIn: https://linkedin.com/in/jorgeasimental
+🔗 Ver perfil de LinkedIn
 
 ---
 
 ## Portafolio
 
 📊 [Ver Portafolio Profesional](https://github.com/jorgesimentalbeaven/jorge-simental-portfolio/blob/main/Portafolio%20Jorge%20Simental.pdf)
-
-📄 [CV Versión Completa](https://github.com/jorgesimentalbeaven/jorge-simental-portfolio/blob/main/Jorge_Simental_CV_Completo.pdf)
-
-📄 [CV Versión Corta](https://github.com/jorgesimentalbeaven/jorge-simental-portfolio/blob/main/Jorge_Simental_CV_Corto.pdf)
 
 🎓 [Certificado TripleTen Data Analyst](https://github.com/jorgesimentalbeaven/jorge-simental-portfolio/blob/main/Certificado_TripleTen_Data_Analyst.pdf)
 
