@@ -32,7 +32,7 @@ Transformo datos en información útil para la toma de decisiones. Combino anál
 ## Portafolio
 
 🔗 Portfolio Principal:
-https://github.com/jorgesimentalbeaven/jorge-simental-portfolio
+https://github.com/jorgesimentalbeaven/jorge-simental-portfolio/blob/d49310fb39febfeaece40c0e901215335f43884e/Portafolio%20Jorge%20Simental.pdf
 
 ---
 
